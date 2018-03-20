@@ -14,4 +14,5 @@ Este proyecto tiene como objetivo servir de documento de soporte del ejercicio b
 
 
 ### Diagrama de Clases.
-![Diagrama de clase](https://drive.google.com/open?id=1m0-M_ppGFxWGlWl_4tetGfENmz3ZZb-O)
+
+![diagrama de clase](https://drive.google.com/file/d/1m0-M_ppGFxWGlWl_4tetGfENmz3ZZb-O/view)
