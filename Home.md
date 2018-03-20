@@ -15,6 +15,6 @@ Este proyecto tiene como objetivo servir de documento de soporte del ejercicio b
 
 ### Diagrama de Clases.
 
-![diagrama de clase](https://drive.google.com/file/d/1m0-M_ppGFxWGlWl_4tetGfENmz3ZZb-O/view)
 
+![diagrama clase](https://github.com/fcaptuayo/callCenter/blob/master/Diagrama%20de%20clase.png)
 [https://drive.google.com/file/d/1m0-M_ppGFxWGlWl_4tetGfENmz3ZZb-O/view](Diagrama de clase)
